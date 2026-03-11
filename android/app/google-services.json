@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "552223069949",
+    "project_id": "communitycnnect",
+    "storage_bucket": "communitycnnect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552223069949:android:07ae35e424a08d8bec9094",
+        "android_client_info": {
+          "package_name": "com.denispryme.communityconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnI_tQciXGkU53MF5fwycwCrfVqrt_wNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552223069949:android:7a36a5db46bd7ec5ec9094",
+        "android_client_info": {
+          "package_name": "com.denispryme.neighborhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnI_tQciXGkU53MF5fwycwCrfVqrt_wNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
